@@ -1,0 +1,2 @@
+"flight_no,airline,flight_date,origin,destination,sched_dep,actual_dep,delay_min,pax,fuel_kg" 
+"LH123,Lufthansa,2026-08-24,FRA,JFK,10:00,10:15,15,180,45000.5" 
